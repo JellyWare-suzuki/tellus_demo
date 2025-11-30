@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tellus Sample Image Viewer</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #000;
+        color: #fff;
+        font-family: "Segoe UI", sans-serif;
+      }
+      .frame {
+        border: 2px solid #fff;
+        padding: 16px;
+        max-width: 90vw;
+        max-height: 90vh;
+        display: grid;
+        gap: 12px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.4rem;
+        text-align: center;
+        letter-spacing: 0.02em;
+      }
+      .image-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background: #111;
+      }
+      img {
+        max-width: 100%;
+        max-height: 70vh;
+        border: 1px solid #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <h1>Tellus Sample Image</h1>
+      <div class="image-wrap">
+        <img src="./tellus_sample.png" alt="Tellus NDVI or downloaded image" />
+      </div>
+    </div>
+  </body>
+</html>
